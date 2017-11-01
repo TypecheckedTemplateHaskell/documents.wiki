@@ -1,0 +1,1 @@
+We were all reading the Sheard & SPJ paper on Template Haskell.
